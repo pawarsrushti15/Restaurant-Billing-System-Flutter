@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121087401054",
+    "project_id": "restaurant-billing-dcf5a",
+    "storage_bucket": "restaurant-billing-dcf5a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121087401054:android:5a64fb9e7de6ed18f4a8cf",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_billing_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnNYWkuN3l1A2IsOYXqxy9EHhIZrwLk1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
